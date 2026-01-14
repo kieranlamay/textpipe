@@ -6,6 +6,10 @@ pub fn core_hello() -> &'static str {
     "hello from core"
 }
 
+/* 
+    A transformation takes in a textfile input I assume. It saves it in a string which I assume must be owned. You interpret it line by line 
+ */
+
 #[cfg(test)]
 mod tests {
     use super::*;
