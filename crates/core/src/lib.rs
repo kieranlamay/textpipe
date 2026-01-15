@@ -1,22 +1,20 @@
-pub fn add(left: u64, right: u64) -> u64 {
-    left + right
-}
+/*
+ * General ideas/specs:
+ * Read line by line, not including trailing new-line
+ * Transform can output 0 to n output lines
+ * Output lines have the option to borrow input line
+ * 
+ */
+
+
 
 pub fn core_hello() -> &'static str {
     "hello from core"
 }
 
-/* 
-    A transformation takes in a textfile input I assume. It saves it in a string which I assume must be owned. You interpret it line by line 
- */
 
-#[cfg(test)]
-mod tests {
-    use super::*;
+// #[cfg(test)]
+// mod tests {
+//     use super::*;
 
-    #[test]
-    fn it_works() {
-        let result = add(2, 2);
-        assert_eq!(result, 4);
-    }
-}
+// }
