@@ -1,0 +1,8 @@
+[package]
+name = "integration-tests"
+version = "0.1.0"
+edition = "2024"
+
+[dev-dependencies]
+textpipe-core = { path = "../core" }
+textpipe-plugins = { path = "../plugins" }

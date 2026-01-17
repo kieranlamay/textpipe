@@ -27,8 +27,18 @@ pub fn core_hello() -> &'static str {
     "hello from core"
 }
 
-// #[cfg(test)]
-// mod tests {
-//     use super::*;
+#[cfg(test)]
+mod tests {
+    use super::*;
 
-// }
+    // #[test]
+    // fn match_line() {
+    //     let line = b"Hello world!\n";
+    //     let mut reader = BufReader::new(Cursor::new(line));
+    //     let mut output: Vec<u8> = Vec::new();
+
+    //     // run(reader, output, t)
+    //     let result = String::from_utf8(output);
+    // }
+
+}
